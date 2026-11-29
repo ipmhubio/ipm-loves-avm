@@ -188,3 +188,29 @@
 [2025-10-07 11:32:40] [INFO]    [New-IpmPackageName.ps1 : 37]  Package name aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa is between 30-64 characters, using as-is since no existing conversion found.
 [2025-10-07 11:32:40] [INFO]    [New-IpmPackageName.ps1 : 18]  Package name aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa is more than 30 characters. Checking for existing conversion.
 [2025-10-07 11:32:40] [ERROR]   [New-IpmPackageName.ps1 : 32]  Package name aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa is more than 64 characters and no conversion exists.
+[2026-11-29 06:45:11] [INFO]    [Convert-PackageName.ps1 : 30] Converted package name 'azurestackhci-virtualmachineinstance' to 'azurestackhci-vm-instance'
+[2026-11-29 06:45:11] [INFO]    [Convert-PackageName.ps1 : 30] Converted package name 'compute-proximityplacementgroup' to 'compute-prox-placement-group'
+[2026-11-29 06:45:11] [INFO]    [Convert-PackageName.ps1 : 30] Converted package name 'containerinstance-containergroup' to 'container-instance-group'
+[2026-11-29 06:45:11] [INFO]    [Convert-PackageName.ps1 : 30] Converted package name 'maintenance-maintenanceconfiguration' to 'maintenanceconfiguration'
+[2026-11-29 06:45:11] [INFO]    [Convert-PackageName.ps1 : 30] Converted package name 'AZURESTACKHCI-VIRTUALMACHINEINSTANCE' to 'azurestackhci-vm-instance'
+[2026-11-29 06:45:11] [ERROR]   [Convert-PackageName.ps1 : 14] Settings file not found at path: /tmp/0f8ec963-006c-40a2-84a3-a83aaf00b751/non-existent-settings.jsonc
+[2026-11-29 06:45:11] [ERROR]   [Convert-PackageName.ps1 : 43] Error processing name mapping: Conversion from JSON failed with error: Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 10.
+[2026-11-29 06:45:11] [INFO]    [Convert-PackageName.ps1 : 30] Converted package name 'azurestackhci-virtualmachineinstance' to 'azurestackhci-vm-instance'
+[2026-11-29 06:45:12] [INFO]    [Convert-PackageName.ps1 : 30] Converted package name 'test-package' to 'first-replacement'
+[2026-11-29 06:45:12] [INFO]    [Convert-PackageName.ps1 : 30] Converted package name 'test-package_with.special-chars' to 'converted-package'
+[2026-11-29 06:45:12] [INFO]    [New-IpmPackageName.ps1 : 18]  Package name maintenance-maintenanceconfiguration is more than 30 characters. Checking for existing conversion.
+[2026-11-29 06:45:12] [INFO]    [Convert-PackageName.ps1 : 30] Converted package name 'maintenance-maintenanceconfiguration' to 'maintenanceconfiguration'
+[2026-11-29 06:45:12] [INFO]    [New-IpmPackageName.ps1 : 24]  Used existing conversion: Terraform name 'terraform-azurerm-avm-res-maintenance-maintenanceconfiguration' to IPM name 'maintenanceconfiguration'
+[2026-11-29 06:45:12] [INFO]    [New-IpmPackageName.ps1 : 18]  Package name azurestackhci-virtualmachineinstance is more than 30 characters. Checking for existing conversion.
+[2026-11-29 06:45:12] [INFO]    [Convert-PackageName.ps1 : 30] Converted package name 'azurestackhci-virtualmachineinstance' to 'azurestackhci-vm-instance'
+[2026-11-29 06:45:12] [INFO]    [New-IpmPackageName.ps1 : 24]  Used existing conversion: Terraform name 'terraform-azurerm-avm-res-azurestackhci-virtualmachineinstance' to IPM name 'azurestackhci-vm-instance'
+[2026-11-29 06:45:12] [INFO]    [New-IpmPackageName.ps1 : 18]  Package name some-very-long-package-name-here is more than 30 characters. Checking for existing conversion.
+[2026-11-29 06:45:12] [INFO]    [New-IpmPackageName.ps1 : 37]  Package name some-very-long-package-name-here is between 30-64 characters, using as-is since no existing conversion found.
+[2026-11-29 06:45:12] [INFO]    [New-IpmPackageName.ps1 : 18]  Package name aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa is more than 30 characters. Checking for existing conversion.
+[2026-11-29 06:45:12] [ERROR]   [New-IpmPackageName.ps1 : 32]  Package name aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa is more than 64 characters and no conversion exists.
+[2026-11-29 06:45:12] [INFO]    [New-IpmPackageName.ps1 : 18]  Package name aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa is more than 30 characters. Checking for existing conversion.
+[2026-11-29 06:45:12] [INFO]    [New-IpmPackageName.ps1 : 37]  Package name aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa is between 30-64 characters, using as-is since no existing conversion found.
+[2026-11-29 06:45:12] [INFO]    [New-IpmPackageName.ps1 : 18]  Package name aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa is more than 30 characters. Checking for existing conversion.
+[2026-11-29 06:45:12] [INFO]    [New-IpmPackageName.ps1 : 37]  Package name aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa is between 30-64 characters, using as-is since no existing conversion found.
+[2026-11-29 06:45:12] [INFO]    [New-IpmPackageName.ps1 : 18]  Package name aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa is more than 30 characters. Checking for existing conversion.
+[2026-11-29 06:45:12] [ERROR]   [New-IpmPackageName.ps1 : 32]  Package name aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa is more than 64 characters and no conversion exists.
