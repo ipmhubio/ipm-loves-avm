@@ -80,6 +80,12 @@ try
 
     Write-Log "Found $($packagesToPublish.Count) packages to publish" -Level "INFO"
 
+    if (-not $packagesToPublish)
+    {
+        Write-Log "No tested packages to publish" -Level "INFO"
+        return
+    }
+
     #for each package create a distinct package name
     $distinctPackages = $packagesToPublish | Where-Object { $_.Status -eq "Tested" -or $_.Status -eq "Published-tested" -and $_.PartitionKey -ne $null -and $_.PartitionKey -ne "" } | Select-Object -Property PartitionKey -Unique
 
